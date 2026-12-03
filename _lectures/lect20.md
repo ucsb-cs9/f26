@@ -13,7 +13,7 @@ Recorded Lecture: [12_3_26](https://drive.google.com/file/d/1nFMrRJoRhjmTpCM9ZG9
 * Lab09 due Sunday 12/6 by 11:59PM
 * h08 due FRIDAY 12/4 by 11:59PM
 
-* FINAL EXAM: Tuesday 12/8 in-class 8AM- 10AM
+* FINAL EXAM: Tuesday 12/8 in-class 8AM - 10AM
     * Closed book / closed notes / no electronic devices
     * Bring a writing utensil and Student ID
     * Naturally cummulative with a heavier emphasis on post-midterm
@@ -94,5 +94,36 @@ Object Oriented Programming
 * Algorithm Analysis and O-notation
     * Know how to derive O-notation from a time function for various
     data structures and code segments
+   
+* Binary Search
+    * Search for items in a SORTED list
+    * Know implementation and O-notation
+
+* Recursion
+    * Understand how recursive algorithms are managed by the call stack
+    * Able to derive O-notation for various recursive functions
+
+* Linear Data Structures
+    * Know implementations (as covered in textbook / lecture) and O-notation
+    for various functionality / variations of these data structures
+    * Stacks, Queues, Deques, Linked Lists, Ordered linked lists
+
+* Sorting Algorithms
+    * Know the implementation and O-notation (best and worst case scenarios)
+    of various sorting algorithms
+    * Bubble sort (including the optimized version), Selection Sort,
+    Insertion Sort, Merge Sort, and Quick Sort
+
+* Trees
+    * Terminology
+    * Know min-heap / max-heap data structure implementation (and
+    underlying list representation)
+    * Binary Trees
+        * Know the nodes and references implementation
+        * Tree traversals: pre, in, post order traversals
+    * Binary Search Trees
+        * Know the BST property and how insertion order affects the structure
+        * Know various BST methods (put, get, deletion), know their
+        behavior and implementation
 '''
 ```
